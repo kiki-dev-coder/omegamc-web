@@ -1,1 +1,1 @@
-# omegamc-web
+# OmegaMC Web
